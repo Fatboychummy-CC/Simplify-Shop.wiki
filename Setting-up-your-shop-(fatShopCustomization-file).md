@@ -84,3 +84,18 @@ Allows you to set the background and the foreground(text) of the shop's name-bar
 Allows you to set the background and the foreground(text) of the shop's item-information bar.
 
 ![Item info bar](https://i.imgur.com/j2AaPDA.png)
+
+## `infoBar`
+Allows you to set the background and the foreground(text) of the shop's footer (or information bar).
+
+![shop footer](https://i.imgur.com/mGrXn5a.png)
+
+## `buttons`
+Allows you to set the background and the foreground(text) of the enabled buttons.
+
+![enabled buttons](https://i.imgur.com/W75d3p6.png)
+
+## `disabledButtons`
+Allows you to set the background and the foreground(text) of the disabled buttons.
+
+![disabled buttons](https://i.imgur.com/ejMiSMy.png)
