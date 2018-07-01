@@ -109,3 +109,13 @@ Allows you to set the background and the foreground(text) of the selected item, 
 Allows you to set the background and the foreground(text) of the "bigSelection" popup, which appears when there is a selected item.
 
 ![big selected item](https://i.imgur.com/JRH5GhF.png)
+
+## `selectedEmptyStock`
+Allows you to set the background and the foreground(text) of the selected item, if the stock is empty for that item.
+
+![empty stock selected item](https://i.imgur.com/w2G6Xi4.png)
+
+## `bigSelectionEmptyStock`
+Allows you to set the background and the foreground(text) of the "bigSelection" popup, which appears when there is a selected item, and if the item has no remaining stock.
+
+![empty stock bigSelection](https://i.imgur.com/fYZE3Cb.png)
