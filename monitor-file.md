@@ -1,6 +1,6 @@
 [[return to Setting-up-your-shop|Setting-up-your-shop]]
 ***
-The `.monitor` file is only required if you have multiple monitor attached to your storage network.  Simply type the name of your monitor that is displayed when you connect it to the network into this file.
+The `.monitor` file is only required if you have multiple monitors attached to your storage network.  Simply type the name of your monitor that is displayed when you connect it to the network into this file.
 
 For example, if you attached a monitor and it said, 
 
