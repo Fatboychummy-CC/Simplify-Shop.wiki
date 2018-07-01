@@ -55,7 +55,9 @@ This is the maximum items drawn PER PAGE.  For the sake of the test shop, it's s
 These three work in tandem.
 
 `useBothChestTypes`: Use both a modem network of chests, and a single chest attached to the side of the turtle.
+
 `useSingleChest`: Use a single chest attached to the side of the turtle.
+
 `chestSide`: If one of the above is set to true, then this is the chest that will be indexed for items.  Note that it doesn't have to be a "side", and that you CAN have this hooked up to a storage network but only index one chest.  in the future, `chestSide` will be renamed to `chestName`.
 
 If `useBothChestTypes` is true, then `useSingleChest` will be ignored, and `chestSide` will be read from.
@@ -63,4 +65,22 @@ If `useBothChestTypes` is true, then `useSingleChest` will be ignored, and `ches
 ## `compactMode` - Beta feature
 Meant for monitors that are one block tall, compact mode will make the header, and the footer, of the shop much thinner, allowing for more space for items and etc in the center.
 
-##
+## `farthestBackground` (To be renamed "sidebar" in future)
+Allows you to set the background color of the sidebar.
+
+![sidebar](https://i.imgur.com/k78e3ib.png)
+
+## `background`
+Allows you to set the background and the foreground(text) of the background.
+
+![background](https://i.imgur.com/zzJYavS.png)
+
+## `nameBar`
+Allows you to set the background and the foreground(text) of the shop's name-bar.
+
+![name bar](https://i.imgur.com/4xl4H0w.png)
+
+## `itemInfoBar`
+Allows you to set the background and the foreground(text) of the shop's item-information bar.
+
+![Item info bar](https://i.imgur.com/j2AaPDA.png)
