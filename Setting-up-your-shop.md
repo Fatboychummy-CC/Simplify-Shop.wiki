@@ -7,5 +7,7 @@ All dependencies will be installed, and it may display to the monitor (or it mig
 You will notice some files like `k.lua`, `w.lua`, and `r.lua` (and more)... Ignore these files.  You will only actually need to look at a few of the files, which will be listed below.
 
 [[fatItemData|Setting-up-your-shop-(fatItemData-file)]]
+
 [[fatShopCustomization|NULL]]
+
 [[.privKey|NULL]]
