@@ -1,5 +1,5 @@
 [[Return to Setting up your shop|Setting-up-your-shop]]
-
+***
 # The fatItemData File
 This file is simply a table of items which you wish to sell.  Don't worry about organizing it, just throw items in as you wish.  All items are alphabetically sorted upon startup anyways.
 
