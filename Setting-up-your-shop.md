@@ -11,6 +11,6 @@ You will notice some files like `k.lua`, `w.lua`, and `r.lua` (and more)... Igno
 
 [[fatItemData|Setting-up-your-shop-(fatItemData-file)]]
 
-[[fatShopCustomization|NULL]]
+[[fatShopCustomization|Setting-up-your-shop-(fatShopCustomization-file)]]
 
 [[.privKey|NULL]]
