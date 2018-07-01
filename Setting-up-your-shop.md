@@ -14,3 +14,8 @@ You will notice some files like `k.lua`, `w.lua`, and `r.lua` (and more)... Igno
 [[fatShopCustomization|Setting-up-your-shop-(fatShopCustomization-file)]]
 
 [[.privKey|privKey-file]]
+
+### Unrequired, but useful files:
+[[.turtle|turtle-file]]
+
+[[.monitor|monitor-file]]
