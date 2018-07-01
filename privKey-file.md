@@ -14,3 +14,5 @@ Refunds with simplify-shop are non-negotiable.  Refunds will be enabled, or you 
 
 ## Why do I need to put in the public krist address? Can't you just use k.makev2address()?
 This is in the case of typos.  If you type the wrong privatekey, your public krist address may resolve out to a different address.  Likewise, if you type the wrong public krist address, your private key will resolve to a different address.  The shop makes sure the two addresses resolve out to be the same thing, and will error if one of them does not equal the other.
+
+**(Typos are bad, guys, I'm trying to help you avoid them)**
