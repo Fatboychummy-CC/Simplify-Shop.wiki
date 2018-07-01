@@ -119,3 +119,19 @@ Allows you to set the background and the foreground(text) of the selected item, 
 Allows you to set the background and the foreground(text) of the "bigSelection" popup, which appears when there is a selected item, and if the item has no remaining stock.
 
 ![empty stock bigSelection](https://i.imgur.com/fYZE3Cb.png)
+
+## `bigInfo`
+Allows you to set the background and the foreground(text) of the bigInfo window, which displays information like the krist address for your shop.
+
+![big Info Box](https://i.imgur.com/dT6Kfyv.png)
+
+## `itemTableColor1` and `itemTableColor2`
+Allows you to set the background and foreground(text) of the item Table.  Setting these to the same value will mean the the table will be one solid color, setting these to different values will cause an alternating pattern
+
+## `itemTableEmptyStock`
+Allows you to set the background and foreground(text) of the item when the stock for the item is empty.  In a future update there will be two of these to go along with the alternating pattern that some people like to use.
+
+![item table empty stock](https://i.imgur.com/xepIi6J.png)
+
+***
+The REFUNDS and the LOGGER will be explained more in-depth, later.
