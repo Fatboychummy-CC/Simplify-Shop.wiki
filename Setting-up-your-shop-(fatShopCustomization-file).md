@@ -99,3 +99,13 @@ Allows you to set the background and the foreground(text) of the enabled buttons
 Allows you to set the background and the foreground(text) of the disabled buttons.
 
 ![disabled buttons](https://i.imgur.com/ejMiSMy.png)
+
+## `selection`
+Allows you to set the background and the foreground(text) of the selected item, which appears when the screen is tapped.
+
+![selected item](https://i.imgur.com/1CniSHg.png)
+
+## `bigSelection`
+Allows you to set the background and the foreground(text) of the "bigSelection" popup, which appears when there is a selected item.
+
+![big selected item](https://i.imgur.com/JRH5GhF.png)
