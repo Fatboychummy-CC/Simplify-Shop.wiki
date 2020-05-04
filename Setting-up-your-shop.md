@@ -1,6 +1,6 @@
-[Return Home](https://github.com/fatboychummy/Simplify-Shop/wiki)
+[Return Home](https://github.com/Fatboychummy-CC/Simplify-Shop/wiki)
 # Initial setup:
-1. Simply copy/paste `wget https://raw.githubusercontent.com/fatboychummy/Simplify-Shop/master/shop.lua <FILENAME>`
+1. Simply copy/paste `wget https://raw.githubusercontent.com/Fatboychummy-CC/Simplify-Shop/master/shop.lua <FILENAME>`
 2. Run the file
 
 All dependencies will be installed, and it may display to the monitor (or it might error).  Don't worry if it errors, just make sure it goes back to the shell (if it doesn't, just terminate it).
